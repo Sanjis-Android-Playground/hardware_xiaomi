@@ -3,6 +3,7 @@ cc_binary {
     vendor: true,
     relative_install_path: "hw",
     srcs: [
+        "PrimitiveSynth.cpp",
         "Vibrator.cpp",
         "service.cpp",
     ],
